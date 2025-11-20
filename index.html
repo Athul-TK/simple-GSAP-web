@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Supercars</title>
+  <link rel="icon" href="https://png.pngtree.com/png-clipart/20231026/original/pngtree-super-car-logo-icon-png-image_13442161.png">
+  <link rel="stylesheet" href="style.css">
+  <!-- GSAP core + ScrollTrigger -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+  <header class="nav-wrap">
+    <nav class="nav container">
+      <a class="logo" href="#">SuperCars</a>
+      <ul class="nav-list">
+        <li><a href="#specs">Specs</a></li>
+        <li><a href="#features">Features</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <a class="btn primary" href="#contact">Test Drive</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <canvas id="particles"></canvas>
+      <div class="hero-bg"></div>
+      <div class="light-streaks" aria-hidden="true"></div>
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <h1 class="hero-title">Drive The Future</h1>
+          <p class="hero-lead">Cinematic performance, electrified design.</p>
+          <div class="hero-cta">
+            <a class="btn primary" href="#specs">Explore Specs</a>
+            <a class="btn ghost" href="#features">Learn More</a>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <img class="car" src="https://www.supercars.net/blog/wp-content/uploads/2023/07/Rimac-Nevera.jpg"
+            alt="Sleek car">
+          <div class="gloss"></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="specs" class="specs section">
+      <div class="specs-wrap">
+        <div class="specs-track">
+          <div class="spec-card">
+            <h3>0-60 mph</h3>
+            <p>2.9s</p>
+          </div>
+          <div class="spec-card">
+            <h3>Range</h3>
+            <p>360 mi</p>
+          </div>
+          <div class="spec-card">
+            <h3>Top Speed</h3>
+            <p>155 mph</p>
+          </div>
+          <div class="spec-card">
+            <h3>Peak Power</h3>
+            <p>1020 hp</p>
+          </div>
+          <div class="spec-card">
+            <h3>Charging</h3>
+            <p>20–80% in 18 min</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="section reveal">
+      <div class="container">
+        <h2>Features</h2>
+        <div class="cards">
+          <article class="card">
+            <h3>Adaptive Aero</h3>
+            <p>Active aero that adapts to speed and efficiency.</p>
+          </article>
+          <article class="card">
+            <h3>Smart Cockpit</h3>
+            <p>Driver-focused interface with immersive display.</p>
+          </article>
+          <article class="card">
+            <h3>Advanced Safety</h3>
+            <p>AI-assisted safety systems with over-the-air updates.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section reveal">
+      <div class="container">
+        <h2>Contact</h2>
+        <p>Book a test drive or request more information.</p>
+        <form class="contact-form" onsubmit="return false;">
+          <input type="text" placeholder="Your name" required>
+          <input type="email" placeholder="Email" required>
+          <button class="btn primary" type="submit">Send</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>© <span id="year"></span> Automa</div>
+      <div class="socials">Follow: <a href="#">IG</a> · <a href="#">X</a></div>
+    </div>
+  </footer>
+</body>
+
+</html>
